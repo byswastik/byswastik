@@ -1,16 +1,26 @@
-## Hi there 👋
+# Swastik
 
-<!--
-**byswastik/byswastik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building. Exploring. Learning.
 
-Here are some ideas to get you started:
+Interested in software, artificial intelligence,
+product design, science and entrepreneurship.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected Projects
+
+| Project | Focus |
+|---|---|
+| Auralayer | Android personalization |
+| NexoraPlay | Web gaming ecosystem |
+| Shell | Windows personalization |
+
+## Areas of Interest
+
+- Artificial intelligence and autonomous systems
+- Software architecture
+- Local-first computing
+- Product design and engineering
+- Physics and emerging technologies
+
+---
+
+Curiosity drives everything.
